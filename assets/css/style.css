@@ -90,6 +90,43 @@ img:hover
   z-index: 10;
 }
 
+.centralizarSelecao {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(.4rem);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: .3s;
+  z-index: 1;
+}
+
+.centralizarSelecao.ativo {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.fundo-img {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 5%;
+  border-radius: 1vw;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0,0,0,.3);
+}
+
+.fundo-img img {
+  width: clamp(10vw, 15vw, 20vw);
+}
+
+.fundo-img p {
+  margin-top: 15%;
+  font-size: clamp(.3rem, 1.7vw, 2rem);
+  font-weight: bold;
+}
+
 
 
 

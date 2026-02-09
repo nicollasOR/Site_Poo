@@ -172,4 +172,24 @@ img:hover
     {
         font-size: .9rem;
     }
+
+
+    .fundo-img
+    {
+     width: 50%;
+    height: 30%;
+    }
+
+    .fundo-img img
+    {
+        width: 70%;
+        margin-top: 10vw;
+        margin-bottom: auto;
+    }
+
+
+    .fundo-img p 
+    {
+        font-size: 1.2rem;
+    }
 }

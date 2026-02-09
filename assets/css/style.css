@@ -148,3 +148,28 @@ img:hover
         transform: scale(1.5);
     }
 }
+
+
+@media(max-width: 430px)
+{
+    h1 
+    {
+        font-size: 2rem;
+    }
+
+    h2 
+    {
+        font-size: 1.5rem;
+    }
+
+    .card-central
+    {
+        height: 30vh;
+        padding: 0 3%;
+    }
+
+    p
+    {
+        font-size: .9rem;
+    }
+}

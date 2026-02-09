@@ -1,0 +1,21 @@
+@font-face {
+  font-family: 'PokemonFonte';
+  src: url('fonts/PKMN\ RBYGSC.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root
+{
+    --fonte-pokemon: PokemonFonte, sans-serif;
+    --cor-moldura: #FFFF;
+    --texto-contornado: 
+                    -.1rem -.1rem 0 var(--cor-moldura), .1rem -.1rem 0 var(--cor-moldura),
+                    -.1rem  .1rem 0 var(--cor-moldura), .1rem  .1rem 0 var(--cor-moldura);
+    /* horizontal, vertical, desfoque e cor  (tudo de sombra)*/
+
+     /* 
+     cada virgula uma direção diferente,
+     cima, direita, baixo e esquerda, como se fosse no margin e padding btw 
+     */
+}
